@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 質問・相談（社内メンバー向け）
+    url: https://discord.com/channels/1491775811445854268
+    about: 開発に関する一般的な質問は Discord の対応チャンネルへどうぞ
+  - name: 業務委託応募・お問い合わせ（社外向け）
+    url: mailto:info02@shokunin-san.com
+    about: エンジニア募集・案件依頼・その他のご連絡はこちら
